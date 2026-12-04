@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-04T21:18:10.098509+00:00",
+ "updatedAt": "2026-12-04T22:27:29.776053+00:00",
  "source": "Yahoo Finance",
  "symbols": {
   "IXIC": {
    "symbol": "^IXIC",
    "price": 24186.78,
    "prevClose": 24773.02,
-   "marketTime": "2026-12-04T21:18:07+00:00",
+   "marketTime": "2026-12-04T22:15:59+00:00",
    "exchangeTz": "America/New_York",
    "changePct": -2.37,
    "series": {
@@ -569,7 +569,7 @@
    "symbol": "^SOX",
    "price": 9362.48,
    "prevClose": 10002.29,
-   "marketTime": "2026-12-04T21:18:07+00:00",
+   "marketTime": "2026-12-04T22:15:59+00:00",
    "exchangeTz": "America/New_York",
    "changePct": -6.4,
    "series": {
@@ -1564,11 +1564,11 @@
   },
   "VIX": {
    "symbol": "^VIX",
-   "price": 21.76,
+   "price": 21.67,
    "prevClose": 18.46,
-   "marketTime": "2026-12-04T21:03:01+00:00",
+   "marketTime": "2026-12-04T21:15:01+00:00",
    "exchangeTz": "America/Chicago",
-   "changePct": 17.88,
+   "changePct": 17.39,
    "series": {
     "d": [
      "2026-08-03",
@@ -1752,29 +1752,29 @@
      19.26,
      18.38,
      18.46,
-     21.76
+     21.67
     ]
    },
-   "chg5": -2.05,
-   "chg5Pct": -8.61,
-   "chg20": -3.88,
-   "chg20Pct": -15.13,
-   "chg60": 5.92,
-   "chg60Pct": 37.37,
-   "chg120": 3.32,
-   "chg120Pct": 18.0,
-   "chg250": 5.99,
-   "chg250Pct": 37.98,
+   "chg5": -2.14,
+   "chg5Pct": -8.99,
+   "chg20": -3.97,
+   "chg20Pct": -15.48,
+   "chg60": 5.83,
+   "chg60Pct": 36.81,
+   "chg120": 3.23,
+   "chg120Pct": 17.52,
+   "chg250": 5.9,
+   "chg250Pct": 37.41,
    "ma20": 23.19,
    "ma200": 18.83
   },
   "USDKRW": {
    "symbol": "KRW=X",
-   "price": 1317.52,
+   "price": 1318.08,
    "prevClose": 1325.58,
-   "marketTime": "2026-12-04T21:18:08+00:00",
+   "marketTime": "2026-12-04T22:00:00+00:00",
    "exchangeTz": "Europe/London",
-   "changePct": -0.61,
+   "changePct": -0.57,
    "series": {
     "d": [
      "2025-12-04",
@@ -2298,20 +2298,20 @@
      1323.98,
      1327.48,
      1325.58,
-     1317.52
+     1318.08
     ]
    },
-   "chg5": -26.01,
-   "chg5Pct": -1.94,
-   "chg20": -38.82,
-   "chg20Pct": -2.86,
-   "chg60": -30.65,
-   "chg60Pct": -2.27,
-   "chg120": -220.04,
-   "chg120Pct": -14.31,
-   "chg250": -154.22,
-   "chg250Pct": -10.48,
-   "ma20": 1336.31,
+   "chg5": -25.45,
+   "chg5Pct": -1.89,
+   "chg20": -38.26,
+   "chg20Pct": -2.82,
+   "chg60": -30.09,
+   "chg60Pct": -2.23,
+   "chg120": -219.48,
+   "chg120Pct": -14.27,
+   "chg250": -153.66,
+   "chg250Pct": -10.44,
+   "ma20": 1336.33,
    "ma200": 1433.72
   }
  },
@@ -2319,7 +2319,7 @@
  "fg": {
   "score": 39.8,
   "rating": "fear",
-  "timestamp": "2026-12-04T21:05:35+00:00",
+  "timestamp": "2026-12-04T22:05:26+00:00",
   "source": "CNN",
   "prevClose": 47.1,
   "prev1w": 29.5,
