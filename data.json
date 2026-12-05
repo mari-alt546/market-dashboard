@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T04:15:20.143027+00:00",
+ "updatedAt": "2026-12-05T14:15:50.565347+00:00",
  "source": "Yahoo Finance",
  "symbols": {
   "IXIC": {
@@ -1566,7 +1566,7 @@
    "symbol": "^VIX",
    "price": 21.67,
    "prevClose": 18.46,
-   "marketTime": "2026-12-04T21:15:00+00:00",
+   "marketTime": "2026-12-04T21:15:01+00:00",
    "exchangeTz": "America/Chicago",
    "changePct": 17.39,
    "series": {
