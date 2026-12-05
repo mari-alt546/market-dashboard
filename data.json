@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:15:50.565347+00:00",
+ "updatedAt": "2026-12-05T22:16:42.939230+00:00",
  "source": "Yahoo Finance",
  "symbols": {
   "IXIC": {
@@ -1772,7 +1772,7 @@
    "symbol": "KRW=X",
    "price": 1322.7,
    "prevClose": 1316.39,
-   "marketTime": "2026-12-05T03:30:37+00:00",
+   "marketTime": "2026-12-05T03:30:30+00:00",
    "exchangeTz": "Europe/London",
    "changePct": 0.48,
    "series": {
@@ -2317,12 +2317,12 @@
  },
  "errors": [],
  "fg": {
-  "score": 39.8,
+  "score": 39.9,
   "rating": "fear",
   "timestamp": "2026-12-04T23:59:54+00:00",
   "source": "CNN",
-  "prevClose": 47.1,
+  "prevClose": 47.2,
   "prev1w": 29.5,
-  "prev1m": 34.2
+  "prev1m": 34.3
  }
 }
