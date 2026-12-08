@@ -486,7 +486,7 @@ createApp({
 
     // ---- 게이지 (과열 진단) ----
     const zoneOf = (v, z) => { if (v == null) return ['', '–']; if (v <= z.low) return ['buy', '과매도']; if (v >= z.top) return ['sell', '극단 과열']; if (v >= z.high) return ['sell', '과열']; if (v >= z.warn) return ['warn', '주의']; return ['', '보통']; };
-    const perZone = (v, p) => { if (v == null) return ['', '입력 필요']; if (v <= p.cheap) return ['buy', '저평가']; if (v >= p.top) return ['sell', '극단 고평가']; if (v >= p.high) return ['sell', '고평가']; if (v >= p.warn) return ['warn', '평균 이상']; return ['', '평균']; };
+    const perZone = (v, p) => { if (v == null) return ['', '입력 필요']; if (v <= p.cheap) return ['buy', '저평가']; if (v >= p.top) return ['sell', '극단 고평가']; if (v >= p.high) return ['sell', '고평가']; if (v >= p.warn) return ['warn', '평균 이상']; if (v < p.avgLo) return ['', '평균보다 낮음']; return ['', '평균']; };
     const mkGauge = (key, name, v, text, min, max, cuts, toneZone, why) => {
       const pts = [min, ...cuts.map(c => c[0]), max];
       const zones = pts.slice(0, -1).map((a, k) => ({ w: Math.max(0.001, pts[k + 1] - a), tone: k === 0 ? cuts[0][1] : cuts[k - 1][2] }));
