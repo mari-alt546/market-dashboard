@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:39:42.780341+00:00",
+ "updatedAt": "2026-12-12T23:59:11.604195+00:00",
  "source": "Yahoo Finance",
  "symbols": {
   "IXIC": {
@@ -1772,7 +1772,7 @@
    "symbol": "KRW=X",
    "price": 1323.7,
    "prevClose": 1325.91,
-   "marketTime": "2026-12-12T03:30:51+00:00",
+   "marketTime": "2026-12-12T03:30:50+00:00",
    "exchangeTz": "Europe/London",
    "changePct": -0.17,
    "series": {
