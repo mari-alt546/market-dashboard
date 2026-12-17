@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-17T21:59:41.454958+00:00",
+ "updatedAt": "2026-12-17T23:35:16.259092+00:00",
  "source": "Yahoo Finance",
  "symbols": {
   "IXIC": {
    "symbol": "^IXIC",
    "price": 24420.18,
    "prevClose": 23448.5,
-   "marketTime": "2026-12-17T21:59:38+00:00",
+   "marketTime": "2026-12-17T22:15:59+00:00",
    "exchangeTz": "America/New_York",
    "changePct": 4.14,
    "series": {
@@ -569,7 +569,7 @@
    "symbol": "^SOX",
    "price": 10180.03,
    "prevClose": 9369.93,
-   "marketTime": "2026-12-17T21:59:40+00:00",
+   "marketTime": "2026-12-17T22:15:59+00:00",
    "exchangeTz": "America/New_York",
    "changePct": 8.65,
    "series": {
@@ -1770,11 +1770,11 @@
   },
   "USDKRW": {
    "symbol": "KRW=X",
-   "price": 1339.83,
+   "price": 1339.43,
    "prevClose": 1340.89,
-   "marketTime": "2026-12-17T21:58:05+00:00",
+   "marketTime": "2026-12-17T23:35:15+00:00",
    "exchangeTz": "Europe/London",
-   "changePct": -0.08,
+   "changePct": -0.11,
    "series": {
     "d": [
      "2025-12-17",
@@ -2298,28 +2298,28 @@
      1323.32,
      1323.24,
      1340.89,
-     1339.83
+     1339.43
     ]
    },
-   "chg5": 22.73,
-   "chg5Pct": 1.73,
-   "chg20": 9.43,
-   "chg20Pct": 0.71,
-   "chg60": -22.67,
-   "chg60Pct": -1.66,
-   "chg120": -211.98,
-   "chg120Pct": -13.66,
-   "chg250": -98.08,
-   "chg250Pct": -6.82,
-   "ma20": 1329.47,
-   "ma200": 1427.24
+   "chg5": 22.33,
+   "chg5Pct": 1.7,
+   "chg20": 9.03,
+   "chg20Pct": 0.68,
+   "chg60": -23.07,
+   "chg60Pct": -1.69,
+   "chg120": -212.38,
+   "chg120Pct": -13.69,
+   "chg250": -98.48,
+   "chg250Pct": -6.85,
+   "ma20": 1329.45,
+   "ma200": 1427.23
   }
  },
  "errors": [],
  "fg": {
   "score": 32.0,
   "rating": "fear",
-  "timestamp": "2026-12-17T21:38:55+00:00",
+  "timestamp": "2026-12-17T23:19:11+00:00",
   "source": "CNN",
   "prevClose": 22.6,
   "prev1w": 24.5,
